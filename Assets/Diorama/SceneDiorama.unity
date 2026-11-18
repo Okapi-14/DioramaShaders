@@ -473,8 +473,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DayNightCycle
   directionalLight: {fileID: 1779517817}
-  timeOfDay: 0.3
-  dayDurationSeconds: 120
+  timeOfDay: 0.4
+  dayDurationSeconds: 30
   animate: 1
   sunAzimuth: 30
   sunColor:
@@ -949,8 +949,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 12
   m_Type: 1
-  m_Color: {r: 1, g: 0.85889584, b: 0.6946424, a: 1}
-  m_Intensity: 1.0729506
+  m_Color: {r: 1, g: 0.9847216, b: 0.941804, a: 1}
+  m_Intensity: 1.2260545
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1041,7 +1041,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1779517816}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.15110412, y: 0.25563255, z: -0.04048823, w: 0.9540337}
+  m_LocalRotation: {x: 0.43852118, y: 0.23060946, z: -0.1175014, w: 0.8606462}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0

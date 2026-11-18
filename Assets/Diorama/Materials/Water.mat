@@ -38,7 +38,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _CrestHeight: 1.2
+    - _CrestHeight: 2
     - _DeptMax: 4
     - _FoamDistance: 0.8
     - _QueueControl: 0
